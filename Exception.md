@@ -1,17 +1,14 @@
-**Function**: ` image_to_ascii_art(imgpath: str, output_file: str = "pywhatkit_asciiart.txt") -> str`
+Custom Exceptions present within PyWhatKit library
 
+* **CountryCodeException** <br>
+  This exception is raised when the Phone Number passed as a string to the `sendwhatmsg` and `sendwhatmsg_to_group` function does not contain the country code. The country code is something that starts with + like `+91` is for India and so on. For Example, the Correct form to pass an Indian Phone Number is `+912345678900`.
 
-This is used to convert an Image to an ASCII Art form that is stored in a text file. <br>
-If the image that you want to convert is stored in the same directory where the python file is stored you can just pass the name of the file.
-If it is in another directory then you need to give the full Path to the file. <br>
+* **CallTimeException** <br>
+  This exception is raised when the time left to send the message is less than the `wait_time` as WhatsApp Web takes some time to open and load to the chat.
 
-Same Directory: `pywhatkit.image_to_ascii_art("Me.png")` 
+* **InternetException** <br>
+  This exception is raised when the the host machine is not connected to the Internet.
 
-Different Directory: `pywhatkit.image_to_ascii_art("C:\Example\Example.png")` <br>
-
-By default, the output is stored in `pywhatkit_asciiart.txt`, but you can change the output filename with <br>
- 
-`pywhatkit.image_to_ascii_art('example.png', 'filename.txt')`
-
-
- 
+* **InvalidBrowserName** <br>
+  This exception is raised when the `browser` parameter of the `sendwhatmsg()` function does not receive a valid browser name. Valid names are chrome, firefox, brave, opera.
+  
