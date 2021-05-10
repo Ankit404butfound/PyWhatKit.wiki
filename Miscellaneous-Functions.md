@@ -9,7 +9,7 @@ Example: `pywhatkit.info("Python Language", 10)`
 
 This function is used to play the most relevant YouTube Video associated with a Topic. If you are facing issues with this function like malformed URL's you can set the `use_api` parameter to be `True`, this uses the PyWhatKit playonyt API to fetch the Video URL.
 
-Example: `pywhatkit.playontyt("Python")`
+Example: `pywhatkit.playontyt("Python", use_api = True)` (if you want to use the API)
 
 **Function:** `search(topic: str) -> None` 
 
@@ -19,4 +19,8 @@ This function is used to search google for a specific topic and then open's a ne
 
 This function shows the history of all the messages that have been sent using this library.
 
+**Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> None`
 
+This function is used to take a screenshot, you can change the name of the output file. The saved file will be PNG.
+
+Example: `pywhatkit.take_screenshot("myscreenshot")`
