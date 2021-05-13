@@ -12,3 +12,5 @@ Custom Exceptions present within PyWhatKit library
 * **InvalidBrowserName** <br>
   This exception is raised when the `browser` parameter of the `sendwhatmsg()` function does not receive a valid browser name. Valid names are chrome, firefox, brave, opera.
   
+* **UnsupportedEmailProvider** <br>
+    This exception is raised when the email provider (derived from the email address, see [this](https://github.com/Ankit404butfound/PyWhatKit/wiki/Sending-a-Mail)) is currently not supported by the library. It occurs when the provider can't be found in the hostnames dictionary declared in `mail.py`. 
