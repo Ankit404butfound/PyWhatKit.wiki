@@ -10,5 +10,5 @@ Example: `pywhatkit.shutdown(5)`
 
 This function is used to cancel the scheduled shutdown for Windows, MacOS and Linux based distributions.
 
-Example: `pywhatkit.cancelShutdown()`
+Example: `pywhatkit.cancel_shutdown()`
 
