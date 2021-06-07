@@ -6,6 +6,7 @@ Example: `pywhatkit.info("Python Language", 10)`
 
 
 **Function:** `playonyt(topic: str, use_api: bool = False) -> str`
+def open_web() -> bool:
 
 This function is used to play the most relevant YouTube Video associated with a Topic. If you are facing issues with this function like malformed URL's you can set the `use_api` parameter to be `True`, this uses the PyWhatKit playonyt API to fetch the Video URL.
 
@@ -24,3 +25,9 @@ This function shows the history of all the messages that have been sent using th
 This function is used to take a screenshot, you can change the name of the output file. The saved file will be PNG.
 
 Example: `pywhatkit.take_screenshot("myscreenshot")`
+
+**Function:** `def open_web() -> bool`
+
+This function is used to open WhatsApp Web. Returns True if it opened successfully otherwise False.
+
+Example: `pywhatkit.open_web()`
