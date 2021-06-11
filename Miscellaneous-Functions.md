@@ -1,4 +1,4 @@
-**Function:** `def info(topic: str, lines: int = 3, return_value: bool = False) -> Optional[str]:`
+**Function:** `def info(topic: str, lines: int = 3, return_value: bool = False) -> Optional[str]`
 
 This function is used to get the details of a topic using the Wikipedia API. The lines parameter can be used to specify the number of lines to fetch. The `return_value` parameter specifies whether the data fetched from the Wikipedia API should be returned or not.
 
@@ -12,15 +12,15 @@ This function is used to play the most relevant YouTube Video associated with a 
 
 Example: `pywhatkit.playontyt("Python", use_api = True)` (if you want to use the API)
 
-**Function:** `search(topic: str) -> None` 
+**Function:** `search(topic: str) -> NoReturn` 
 
 This function is used to search google for a specific topic and then open's a new browser to the search result page. 
 
-**Function:** `show_history() -> None`
+**Function:** `show_history() -> NoReturn`
 
 This function shows the history of all the messages that have been sent using this library.
 
-**Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> None`
+**Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> NoReturn`
 
 This function is used to take a screenshot, you can change the name of the output file. The saved file will be PNG.
 
@@ -31,3 +31,7 @@ Example: `pywhatkit.take_screenshot("myscreenshot")`
 This function is used to open WhatsApp Web. Returns True if it opened successfully otherwise False.
 
 Example: `pywhatkit.open_web()`
+
+**Function:** `def close_tab(wait_time: int = 2) -> NoReturn`
+
+Closes the currently active browser tab. The `wait_time` parameter specifies the time to wait before closing the tab.
