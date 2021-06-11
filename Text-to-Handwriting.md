@@ -1,4 +1,4 @@
-**Function**: `text_to_handwriting(string: str, save_to: str = "pywhatkit.png", rgb: list = [0, 0, 138]) -> None`
+**Function**: `text_to_handwriting(string: str, save_to: str = "pywhatkit.png", rgb: list = [0, 0, 138]) -> NoReturn`
 
 This is used to convert a string to an Image with Handwritten Characters. <br>
 Example: `pywhatkit.text_to_handwriting("Hello")`
