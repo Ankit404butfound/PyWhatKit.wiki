@@ -22,6 +22,7 @@ This function shows the history of all the messages that have been sent using th
 
 **Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> NoReturn`
 
+Only for MacOS and Windows.
 This function is used to take a screenshot, you can change the name of the output file. The saved file will be PNG.
 
 Example: `pywhatkit.take_screenshot("myscreenshot")`
