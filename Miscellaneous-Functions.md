@@ -6,21 +6,21 @@ Example: `pywhatkit.info("Python Language", 10)`
 
 
 **Function:** `playonyt(topic: str, use_api: bool = False) -> str`
-def open_web() -> bool:
+
 
 This function is used to play the most relevant YouTube Video associated with a Topic. If you are facing issues with this function like malformed URL's you can set the `use_api` parameter to be `True`, this uses the PyWhatKit playonyt API to fetch the Video URL.
 
 Example: `pywhatkit.playontyt("Python", use_api = True)` (if you want to use the API)
 
-**Function:** `search(topic: str) -> NoReturn` 
+**Function:** `search(topic: str) -> None` 
 
 This function is used to search google for a specific topic and then open's a new browser to the search result page. 
 
-**Function:** `show_history() -> NoReturn`
+**Function:** `show_history() -> None`
 
 This function shows the history of all the messages that have been sent using this library.
 
-**Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> NoReturn`
+**Function:** `take_screenshot(file_name: str = 'pywhatkit_screenshot') -> None`
 
 Only for MacOS and Windows.
 This function is used to take a screenshot, you can change the name of the output file. The saved file will be PNG.
@@ -33,6 +33,6 @@ This function is used to open WhatsApp Web. Returns True if it opened successful
 
 Example: `pywhatkit.open_web()`
 
-**Function:** `def close_tab(wait_time: int = 2) -> NoReturn`
+**Function:** `def close_tab(wait_time: int = 2) -> None`
 
 Closes the currently active browser tab. The `wait_time` parameter specifies the time to wait before closing the tab.
