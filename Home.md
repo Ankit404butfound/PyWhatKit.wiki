@@ -25,4 +25,4 @@ Latest Version: `4.8`
 <br>
 Last Release: `June 15, 2021`
 <br>
-Supported Python Versions: `> 3.6`
+Supported Python Versions: `>= 3.7`
