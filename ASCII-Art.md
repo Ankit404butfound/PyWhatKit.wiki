@@ -1,4 +1,4 @@
-**Function**: ` image_to_ascii_art(imgpath: str, output_file: str = "pywhatkit_asciiart.txt") -> str`
+**Function**: ` image_to_ascii_art(imgpath: str, output_file: str = "pywhatkit_asciiart") -> str`
 
 
 This is used to convert an Image to an ASCII Art form that is stored in a text file. <br>
@@ -11,7 +11,7 @@ Different Directory: `pywhatkit.image_to_ascii_art("C:\Example\Example.png")` <b
 
 By default, the output is stored in `pywhatkit_asciiart.txt`, but you can change the output filename with <br>
  
-`pywhatkit.image_to_ascii_art('example.png', 'filename.txt')`
+`pywhatkit.image_to_ascii_art('example.png', 'filename')`
 
 
  
