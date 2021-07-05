@@ -25,3 +25,7 @@ This function is used to Maximise the browser Window so that the messages can be
                           tab_close: bool = False) -> None`
 
 This function is used to send the message instantly. The `tab_close` parameter specifies that whether the previous tab should be closed or not after sending the message.
+
+**Function:** `sendwhats_image(phone_no: str, img_path: str, caption: str = " ", wait_time: int = 15) -> None`
+
+This function is used to send Images, GIF, Videos to WhatsApp users. Its currently available for Linux and Windows Distributions only. For Linux based distributions you need `xclip` installed on your system. You can search for install instructions on Google. The `caption` parameter is used to specify the text that is to be sent with the Image. You can also leave it to its default value.
