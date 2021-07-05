@@ -5,10 +5,10 @@ This function is used to get the details of a topic using the Wikipedia API. The
 Example: `pywhatkit.info("Python Language", 10)`
 
 
-**Function:** `playonyt(topic: str, use_api: bool = False) -> str`
+**Function:** `playonyt(topic: str, use_api: bool = False, open_video: bool = True) -> Union[str, None]`
 
 
-This function is used to play the most relevant YouTube Video associated with a Topic. If you are facing issues with this function like malformed URL's you can set the `use_api` parameter to be `True`, this uses the PyWhatKit playonyt API to fetch the Video URL.
+This function is used to play the most relevant YouTube Video associated with a Topic. If you are facing issues with this function like malformed URL's you can set the `use_api` parameter to be `True`, this uses the PyWhatKit playonyt API to fetch the Video URL. `open_video` is used to specify that whether or not you want the video to be opened
 
 Example: `pywhatkit.playontyt("Python", use_api = True)` (if you want to use the API)
 
