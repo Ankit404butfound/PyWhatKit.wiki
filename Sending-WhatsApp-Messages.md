@@ -21,7 +21,7 @@ The `print_wait_time` parameter is used to show the wait time after which the me
 
 This function is used to Maximise the browser Window so that the messages can be sent.
 
-**Function:** `def sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20,
+**Function:** `sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20,
                           tab_close: bool = False) -> None`
 
 This function is used to send the message instantly. The `tab_close` parameter specifies that whether the previous tab should be closed or not after sending the message.
