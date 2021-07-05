@@ -27,7 +27,7 @@ This function is used to take a screenshot, you can change the name of the outpu
 
 Example: `pywhatkit.take_screenshot("myscreenshot")`
 
-**Function:** `def open_web() -> bool`
+**Function:** `open_web() -> bool`
 
 This function is used to open WhatsApp Web. Returns True if it opened successfully otherwise False.
 
