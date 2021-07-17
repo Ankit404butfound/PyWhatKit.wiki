@@ -14,4 +14,4 @@ Please make sure the Credentials you have entered are correct otherwise you may 
 
 This function can be used to send emails with HTML Code as body content. In background it uses the `send_mail` function to send the email.
 
-Example: `pywhatkit.send_hmail("test@test.com", "password", "test", "<h1>HELLO</h1>, "receive@test.com")`
+Example: `pywhatkit.send_hmail("test@test.com", "password", "test", "<h1>HELLO</h1>", "receive@test.com")`
