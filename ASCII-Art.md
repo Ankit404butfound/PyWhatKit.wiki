@@ -1,4 +1,4 @@
-**Function**: ` image_to_ascii_art(imgpath: str, output_file: str = "pywhatkit_asciiart") -> str`
+**Function**: ` image_to_ascii_art(img_path: str, output_file: str = "pywhatkit_asciiart") -> str`
 
 
 This is used to convert an Image to an ASCII Art form that is stored in a text file. <br>
