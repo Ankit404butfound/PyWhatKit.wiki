@@ -24,8 +24,12 @@ This function is used to Maximise the browser Window so that the messages can be
 **Function:** `sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20,
                           tab_close: bool = False) -> None`
 
-This function is used to send the message instantly. The `tab_close` parameter specifies that whether the previous tab should be closed or not after sending the message.
+This function is used to send the message instantly. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message.
+
+Example: `pywhatkit.sendwhatmsg_instantly("+911234567890", "hello", 15, True)`
 
 **Function:** `sendwhats_image(phone_no: str, img_path: str, caption: str = " ", wait_time: int = 15) -> None`
 
 This function is used to send Images, GIF, Videos to WhatsApp users. Its currently available for Linux and Windows Distributions only. For Linux based distributions you need `xclip` installed on your system. You can search for install instructions on Google. The `caption` parameter is used to specify the text that is to be sent with the Image. You can also leave it to its default value.
+
+Example: `sendwhats_image("+911234567890", "C:\Image.png", "Here is the image", 10)`
