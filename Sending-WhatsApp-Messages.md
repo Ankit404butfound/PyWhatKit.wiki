@@ -13,7 +13,7 @@ Example: `pywhatkit.sendwhatmsg("+910123456789", "Hello", 12, 12, 30)`
 This function is used to WhatsApp messages to a group. The Group ID here is something that you can find in the group invite link. <br>
 For example `https://chat.whatsapp.com/AB123CDEFGHijklmn`, here `AB123CDEFGHijklmn` is the Group ID. Please note the only the group admin can provide you with the Group Invite Link. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message.
 
-Example: `pywhatkit.sendwhatmsg_to_group("AB123CDEFGHijklmn", "hello", 12, 12, 30)`
+Example: `pywhatkit.sendwhatmsg_to_group("AB123CDEFGHijklmn", "hello", 12, 12, 30, tab_close = True)`
 
 The `print_wait_time` parameter is used to show the wait time after which the message will be sent.
 
