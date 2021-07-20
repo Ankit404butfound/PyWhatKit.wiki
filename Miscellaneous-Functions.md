@@ -16,7 +16,7 @@ Example: `pywhatkit.playonyt("Python", use_api = True)` (if you want to use the 
 
 **Function:** `search(topic: str) -> None` 
 
-This function is used to search google for a specific topic and then open's a new browser window to the search result page. 
+This function is used to search google for a specific topic and then open's a new browser tab to the search result page. 
 
 **Function:** `show_history() -> None`
 
