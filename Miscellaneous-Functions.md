@@ -1,6 +1,6 @@
 **Function:** `info(topic: str, lines: int = 3, return_value: bool = False) -> Optional[str]`
 
-This function is used to get the details of a topic using the Wikipedia API. The lines parameter can be used to specify the number of lines to fetch. The `return_value` parameter specifies whether the data fetched from the Wikipedia API should be returned or not.
+This function is used to get the details of a topic using the Wikipedia API. The `lines` parameter can be used to specify the number of lines to fetch. The `return_value` parameter specifies whether the data fetched from the Wikipedia API should be returned or not.
 
 Example: `pywhatkit.info("Python Language", 10)`
 
