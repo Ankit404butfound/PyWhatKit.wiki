@@ -26,7 +26,10 @@ This function is used to Maximise the browser Window so that the messages can be
 
 This function is used to send the message instantly. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message.
 
-Example: `pywhatkit.sendwhatmsg_instantly("+911234567890", "hello", 15, True)`
+Example: `pywhatkit.sendwhatmsg_instantly("+911234567890", "hello", 15, True)` (Closes the tab after the message is sent)
+<br>
+`pywhatkit.sendwhatmsg_instantly("+911234567890", "hello", 15)` (Doesn't close the tab after the message is sent)
+
 
 **Function:** `sendwhats_image(phone_no: str, img_path: str, caption: str = " ", wait_time: int = 15) -> None`
 
