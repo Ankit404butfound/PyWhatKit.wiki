@@ -21,8 +21,8 @@ Report an Issue [here](https://github.com/Ankit404butfound/PyWhatKit/issues).
 Submit a feature request [here](https://pywhatkit.herokuapp.com/request-feature).
 
 ## Version Information
-Latest Version: `5.0`
+Latest Version: `5.1`
 <br>
-Last Release: `July 5, 2021`
+Last Release: `July 24, 2021`
 <br>
 Supported Python Versions: `>= 3.8`
