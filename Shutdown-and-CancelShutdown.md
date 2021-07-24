@@ -4,8 +4,6 @@ This function is used to shutdown the host machine after a given amount of time.
 
 Example: `pywhatkit.shutdown(5)`
 
-<br>
-
 **Function:** `cancel_shutdown() -> None`
 
 This function is used to cancel the scheduled shutdown for Windows, MacOS and Linux based distributions.
