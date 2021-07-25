@@ -40,6 +40,6 @@ This function is used to send Images, GIF, Videos to WhatsApp users. For Linux b
 
 > NOTE: Windows users can send all types of media formats. For Linux based distributions, only `JPEG` and `PNG` are supported. For MacOS users, only `JPEG` is supported currently.
 
-Example: `sendwhats_image("+911234567890", "C:\\Image.png", "Here is the image", 10, True, 5)`
+Example: `pywhatkit.sendwhats_image("+911234567890", "C:\\Image.png", "Here is the image", 10, True, 5)`
 
 In the above example, the tab will be closed in 5 seconds after the image has been delivered.
