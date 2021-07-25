@@ -1,5 +1,6 @@
-**Function:** `send_mail(email_sender: str, password: str, subject: str,
-              message: Union[str, MIMEText], email_receiver: str) -> None`
+```py
+send_mail(email_sender: str, password: str, subject: str, message: Union[str, MIMEText], email_receiver: str) -> None
+```
 
 This function is used to send emails. We use regex to determine the email provider using the domain in the email address and the SMTP hostname is set automatically according to the provider. The SMTP hostname is the location of the SMTP server for the email service you are using. [Here](https://domar.com/smtp_pop3_server) is a list of the SMTP hostnames for some common email services. 
 
@@ -9,8 +10,11 @@ The password here is the App Password that you can get from your Email Account S
 
 Please make sure the Credentials you have entered are correct otherwise you will get an Error!
 
-**Function:** `send_hmail(email_sender: str, password: str, subject: str,
-               html_code: str, email_receiver: str) -> None`
+***
+
+```py
+send_hmail(email_sender: str, password: str, subject: str, html_code: str, email_receiver: str) -> None
+```
 
 This function can be used to send emails with HTML Code as body content. It uses the `send_mail` function to send the email.
 
