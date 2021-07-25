@@ -1,8 +1,8 @@
 ```py
-sendwhatmsg(phone_no: str, message: str, time_hour: int, time_min: int, wait_time: int = 20,tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg(phone_no: str, message: str, time_hour: int, time_min: int, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
-This function is used to send WhatsApp messages to a particular number after a time given by the user. The time should be given in 24 hour format.
+This function is used to send WhatsApp messages to a particular number at a time given by the user. The time should be given in 24 hour format.
 The `tab_close` parameter specifies that whether the previous tab should be closed or not after sending the message. You can control the time after which the tab should be closed by specifying the `close_time` parameter (in seconds).
 
 Example: `pywhatkit.sendwhatmsg("+910123456789", "Hello", 12, 12, 30)`
@@ -11,11 +11,11 @@ Example: `pywhatkit.sendwhatmsg("+910123456789", "Hello", 12, 12, 30)`
 
 
 ```py
-sendwhatmsg_to_group(group_id: str, message: str, time_hour: int, time_min: int, wait_time: int = 20,tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg_to_group(group_id: str, message: str, time_hour: int, time_min: int, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
 This function is used to WhatsApp messages to a group. The Group ID here is something that you can find in the group invite link. <br>
-For example `https://chat.whatsapp.com/AB123CDEFGHijklmn`, here `AB123CDEFGHijklmn` is the Group ID. Please note the only the group admin can provide you with the Group Invite Link. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message. You can control the time after which the tab is closed by specifying the `close_time` parameter (in seconds).
+For example in `https://chat.whatsapp.com/AB123CDEFGHijklmn`, `AB123CDEFGHijklmn` is the Group ID. Please note the only the group admin can provide you with the Group Invite Link. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message. You can control the time after which the tab is closed by specifying the `close_time` parameter (in seconds).
 
 Example: `pywhatkit.sendwhatmsg_to_group("AB123CDEFGHijklmn", "hello", 12, 12, 30, True, 5)`
 
@@ -36,7 +36,7 @@ This function is used to Maximise the browser Window so that the messages can be
 
 
 ```py
-sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20,tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
 This function is used to send the message instantly. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message.
