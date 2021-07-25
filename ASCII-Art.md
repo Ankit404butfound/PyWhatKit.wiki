@@ -12,7 +12,7 @@ Same Directory: `pywhatkit.image_to_ascii_art("Example.png")`
 Different Directory: `pywhatkit.image_to_ascii_art("C:\\Example\\Example.png")` <br>
 
 By default, the output is stored in `pywhatkit_asciiart.txt`, but you can change the output filename with <br>
- 
+
 `pywhatkit.image_to_ascii_art("Example.png", "filename")`
 
 
