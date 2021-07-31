@@ -23,6 +23,6 @@ Submit a feature request [here](https://pywhatkit.herokuapp.com/request-feature)
 ## Version Information
 Latest Version: `5.1`
 <br>
-Last Release: `July 24, 2021`
+Last Release: `July 31, 2021`
 <br>
 Supported Python Versions: `>= 3.8`
