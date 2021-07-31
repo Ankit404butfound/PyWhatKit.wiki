@@ -36,7 +36,9 @@ Example: `pywhatkit.search("Python")`
 ***
 
 
-**Function:** `show_history() -> None`
+```py
+show_history() -> None
+```
 
 This function shows the history of all the messages that have been sent using this library.
 
