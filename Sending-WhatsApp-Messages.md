@@ -58,7 +58,7 @@ sendwhats_image(phone_no: str, img_path: str, caption: str = " ", wait_time: int
 
 This function is used to send Images and GIF's to WhatsApp users. For Linux based distributions you need `xclip` installed on your system. The `caption` parameter is used to specify the text that is to be sent with the Image. You can also leave it to its default value.
 
-> NOTE: Windows users can send all types of media formats except videos. For Linux based distributions, only `JPEG` and `PNG` are supported. For MacOS users, only `JPEG` is supported currently.
+> NOTE: Windows users can send Images (all formats) and GIF's. For Linux based distributions, only `JPEG` and `PNG` are supported. For MacOS users, only `JPEG` is supported currently.
 
 Example: `pywhatkit.sendwhats_image("+911234567890", "C:\\Image.png", "Here is the image", 10, True, 5)`
 
