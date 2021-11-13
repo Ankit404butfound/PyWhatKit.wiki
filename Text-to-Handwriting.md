@@ -12,7 +12,7 @@ The default color value for the handwritten text is Black `rgb(0, 0, 0)` which c
 
 > Note: There is no support for custom hand writings currently.
 
-Example `pywhatkit.text_to_handwriting("Hello", "filename.png", (0, 0, 138))`
+Example: `pywhatkit.text_to_handwriting("Hello", "filename.png", (0, 0, 138))`
 
 <br>
 
