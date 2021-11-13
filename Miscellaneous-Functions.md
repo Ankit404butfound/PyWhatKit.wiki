@@ -68,12 +68,3 @@ open_web() -> bool
 This function is used to open WhatsApp Web. Returns True if it opened successfully otherwise False.
 
 Example: `pywhatkit.open_web()`
-
-***
-
-
-```py
-close_tab(wait_time: int = 2) -> None
-```
-
-Closes the currently active browser tab. The `wait_time` parameter specifies the time to wait before closing the tab.
