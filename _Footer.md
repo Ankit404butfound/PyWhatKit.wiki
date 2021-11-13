@@ -1,1 +1,1 @@
-PyWhatKit Version 5.1
+PyWhatKit Version 5.2
