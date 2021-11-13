@@ -49,7 +49,7 @@ Example: `pywhatkit.show_history()`
 
 
 ```py
-take_screenshot(file_name: str = "pywhatkit_screenshot") -> None
+take_screenshot(file_name: str = "pywhatkit_screenshot", delay: int = 2) -> None
 ```
 
 Only for MacOS and Windows.
