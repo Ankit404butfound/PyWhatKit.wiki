@@ -8,11 +8,11 @@ Example: `pywhatkit.text_to_handwriting("Hello")`
 By default the output filename is `pywhatkit.png` but you can change it by specifying a value for the parameter. <br>
 Example: `pywhatkit.text_to_handwriting("Hello", "filename.png")`
 
-The default color value for the handwritten text is Blue `rgb(0,0,138)` which can be changed as per choice. <br>
+The default color value for the handwritten text is Black `rgb(0, 0, 0)` which can be changed as per choice. <br>
 
 > Note: There is no support for custom hand writings currently.
 
-Example `pywhatkit.text_to_handwriting("Hello", "filename.png", (0, 0, 0))`
+Example `pywhatkit.text_to_handwriting("Hello", "filename.png", (0, 0, 138))`
 
 <br>
 
