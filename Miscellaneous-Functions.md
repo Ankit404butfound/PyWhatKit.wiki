@@ -53,7 +53,7 @@ take_screenshot(file_name: str = "pywhatkit_screenshot", delay: int = 2) -> None
 ```
 
 Only for MacOS and Windows.
-This function is used to take a screenshot, you can change the name of the output file. The saved file will be in the PNG format.
+This function is used to take a screenshot, you can change the name of the output file. The saved file will be in the PNG format. The `delay` parameter is used to set the delay after which the screenshot will be taken.
 
 Example: `pywhatkit.take_screenshot("myscreenshot")`
 
