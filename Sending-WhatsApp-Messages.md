@@ -3,7 +3,7 @@ sendwhatmsg(phone_no: str, message: str, time_hour: int, time_min: int, wait_tim
 ```
 
 This function is used to send WhatsApp messages to a particular number at a time given by the user. The time should be given in 24 hour format.
-The `tab_close` parameter specifies that whether the previous tab should be closed or not after sending the message. You can control the time after which the tab should be closed by specifying the `close_time` parameter (in seconds).
+The `tab_close` parameter specifies whether the tab should we closed after sending the message or not. You can control the time after which the tab should be closed by specifying the `close_time` parameter (in seconds).
 
 Example: `pywhatkit.sendwhatmsg("+910123456789", "Hello", 12, 12, 30)`
 
