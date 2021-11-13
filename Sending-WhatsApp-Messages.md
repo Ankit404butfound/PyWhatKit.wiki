@@ -1,5 +1,5 @@
 ```py
-sendwhatmsg(phone_no: str, message: str, time_hour: int, time_min: int, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg(phone_no: str, message: str, time_hour: int, time_min: int, wait_time: int = 15, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
 This function is used to send WhatsApp messages to a particular number at a time given by the user. The time should be given in 24 hour format.
@@ -11,7 +11,7 @@ Example: `pywhatkit.sendwhatmsg("+910123456789", "Hello", 12, 12, 30)`
 
 
 ```py
-sendwhatmsg_to_group(group_id: str, message: str, time_hour: int, time_min: int, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg_to_group(group_id: str, message: str, time_hour: int, time_min: int, wait_time: int = 15, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
 This function is used to WhatsApp messages to a group. The Group ID here is something that you can find in the group invite link. <br>
@@ -26,7 +26,7 @@ In the above example, the tab will be closed in 5 seconds after the message has 
 
 
 ```py
-sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
+sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 15, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
 This function is used to send the message instantly. The `tab_close` parameter specifies that whether the tab should be closed or not after sending the message.
