@@ -26,16 +26,6 @@ In the above example, the tab will be closed in 5 seconds after the message has 
 
 
 ```py
-check_window() -> None
-```
-
-This function is used to Maximise the browser Window so that the messages can be sent.
-
-
-***
-
-
-```py
 sendwhatmsg_instantly(phone_no: str, message: str, wait_time: int = 20, tab_close: bool = False, close_time: int = 3) -> None
 ```
 
