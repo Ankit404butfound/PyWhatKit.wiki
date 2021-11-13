@@ -8,7 +8,7 @@ Example: `pywhatkit.send_mail("test@test.com", "password", "Test Mail", "This is
 
 The password here is the App Password that you can get from your Email Account Settings. There are various guides online on how to setup these. We recommend you to store the message in a variable if it is a long message so that the code remains readable. <br>
 
-Please make sure the Credentials you have entered are correct otherwise you will get an Error!
+Please make sure the Credentials you have entered are correct and never share you app password with anyone!
 
 ***
 
