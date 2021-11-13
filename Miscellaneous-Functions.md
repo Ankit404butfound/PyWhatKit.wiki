@@ -11,7 +11,7 @@ Example: `pywhatkit.info("Python Language", 10)`
 
 
 ```py
-playonyt(topic: str, use_api: bool = False, open_video: bool = True) -> Union[str]
+playonyt(topic: str, use_api: bool = False, open_video: bool = True) -> str
 ```
 
 
