@@ -9,6 +9,9 @@ You can build PyWhatKit from source to get the latest unreleased features.
 1. Clone the GitHub repository to your local machine in any of the two ways
    * Run `git clone https://github.com/Ankit404butfound/PyWhatKit`
    * Download the zip file from the [homepage](https://github.com/Ankit404butfound/PyWhatKit)
+
+Now change directory to PyWhatKit using `cd PyWhatKit`.
+
 2. Create a Virtual Environment with virtualenv using `python3 -m venv venv`. (OPTIONAL)
 3. Install the dependencies using `pip3 install -r requirements.txt`.
 4. To build the package run `pip3 install -e .` and you are done.
